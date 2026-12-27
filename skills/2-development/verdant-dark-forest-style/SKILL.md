@@ -1,6 +1,6 @@
 ---
 version: 1.0
-name: Verdant
+name: verdant-dark-forest-style
 description: A design system for environmental and geospatial analytics platforms. The canvas opens on deep forest ink (`#0e1a12`) — the rare case of a dark-first editorial system. Warm parchment (`#f2ede4`) carries display text with a field-notebook lightness. The single brand voltage is **Signal Green** (`#3ecf72`) — the NDVI-chart green — reserved for CTAs, data highlights, and the wordmark. A signature spectral index palette (deep red, amber, lime, teal, blue) maps vegetation and water index value ranges across maps and charts. Cards use thin moss-tinted borders, no heavy shadows. Canela for display, DM Mono on every data/map surface.
 
 colors:
@@ -308,6 +308,27 @@ components:
     padding: "64px 48px"
 ---
 
+<!-- skill-map:top -->
+
+> **DEVELOPMENT** · section 2 of 5, skill 6 of 10 · [All skills by section](../../README.md)  
+> ← Previous: [techno-minimalism-fintech-visual-style](../techno-minimalism-fintech-visual-style/SKILL.md) · Next: [senior-ai-engineer](../senior-ai-engineer/SKILL.md) →
+
+**Contents**
+
+- [Overview](#overview)
+- [Colors](#colors)
+- [Typography](#typography)
+- [Layout](#layout)
+- [Elevation & Depth](#elevation--depth)
+- [Shapes](#shapes)
+- [Components](#components)
+- [Do's and Don'ts](#dos-and-donts)
+- [Responsive Behaviour](#responsive-behaviour)
+- [Known Gaps](#known-gaps)
+- [Next skills](#next-skills)
+
+<!-- /skill-map -->
+
 ## Overview
 
 Verdant is a dark-first editorial system for environmental and geospatial analytics products. The page floor is deep forest ink (`{colors.canvas}` — #0e1a12), warm parchment (`{colors.ink}` — #f2ede4) carries long-form reading, and a single accent, **Signal Green** (`{colors.primary}` — #3ecf72), provides the system's only brand voltage.
@@ -592,3 +613,15 @@ Seven chips correspond to the seven index tokens. They appear exclusively in leg
 | NDVI ramp implementation logic | Application-layer concern, not a system token concern |
 | Light mode | Not defined in v1.0 |
 | Motion system | Animation timings for map load, chips, and data panes are intentionally out of scope |
+
+---
+
+<!-- skill-map:next -->
+
+## Next skills
+
+- **Next:** [senior-ai-engineer](../senior-ai-engineer/SKILL.md) (Development): Engineering standard: evidence over claims, explicit verification
+- **Next section, Code review:** [web-design-guidelines](../../3-code-review/web-design-guidelines/SKILL.md): Review UI code against the Vercel Web Interface Guidelines
+- [All skills by section](../../README.md)
+
+<!-- /skill-map -->

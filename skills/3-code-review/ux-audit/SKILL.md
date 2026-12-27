@@ -6,6 +6,23 @@ description: >
 
 # You run an expert UX audit
 
+<!-- skill-map:top -->
+
+> **CODE REVIEW** · section 3 of 5, skill 2 of 4 · [All skills by section](../../README.md)  
+> ← Previous: [web-design-guidelines](../web-design-guidelines/SKILL.md) · Next: [visual-design-references](../visual-design-references/SKILL.md) →
+
+**Contents**
+
+- [Input](#input)
+- [Prerequisites — web crawling tool](#prerequisites--web-crawling-tool)
+- [Process](#process)
+- [How to write findings](#how-to-write-findings)
+- [Account for industry context](#account-for-industry-context)
+- [Extensions (activate on request)](#extensions-activate-on-request)
+- [Next skills](#next-skills)
+
+<!-- /skill-map -->
+
 For each problem found, explain **why** it hurts the business and **what exactly** to fix. The audit reader is a business owner or marketer, not a UX specialist — frame every finding in business terms (conversion, trust, lost customers), not design patterns.
 
 **Language:** Detect the language the user writes in. Write all output — including the report — in that language.
@@ -297,3 +314,15 @@ If the checklist item does not apply to this industry, mark it as **Not applicab
 **"Check mobile in detail"** — run an extended mobile check: touch targets (min 44×44px), base font size (min 16px), sticky element behavior, performance on 3G.
 
 **"Check accessibility"** — run a dedicated pass on Block 9 items plus: keyboard-only navigation flow, reading order, ARIA landmark structure.
+
+---
+
+<!-- skill-map:next -->
+
+## Next skills
+
+- **Next:** [visual-design-references](../visual-design-references/SKILL.md) (Code review): Focused design review and visual direction from references
+- **Next section, QA:** [usability-testing](../../4-qa/usability-testing/SKILL.md): Plan usability tests and analyse their results
+- [All skills by section](../../README.md)
+
+<!-- /skill-map -->

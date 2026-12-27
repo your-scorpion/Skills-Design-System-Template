@@ -1,6 +1,6 @@
 ---
 version: 1.1
-name: AXIOM
+name: techno-minimalism-fintech-visual-style
 description: |
   A dual-canvas design system built on tension and precision. The void canvas
   (dark mode) runs near-black with electric chartreuse and hot coral weapons.
@@ -437,6 +437,28 @@ components:
     borderTop: "1px solid {colors.ink-hairline}"
 ---
 
+<!-- skill-map:top -->
+
+> **DEVELOPMENT** · section 2 of 5, skill 5 of 10 · [All skills by section](../../README.md)  
+> ← Previous: [colorize](../colorize/SKILL.md) · Next: [verdant-dark-forest-style](../verdant-dark-forest-style/SKILL.md) →
+
+**Contents**
+
+- [Overview](#overview)
+- [Canvas System](#canvas-system)
+- [Color Philosophy](#color-philosophy)
+- [Typography](#typography)
+- [Layout](#layout)
+- [Elevation & Depth](#elevation--depth)
+- [Component Reference](#component-reference)
+- [Do's and Don'ts](#dos-and-donts)
+- [Responsive Behavior](#responsive-behavior)
+- [Iteration Guide](#iteration-guide)
+- [Known Gaps](#known-gaps)
+- [Next skills](#next-skills)
+
+<!-- /skill-map -->
+
 ## Overview
 
 AXIOM v1.1 is a dual-canvas system built on tension, contrast, and precision. The void canvas stays near-black with electric chartreuse and hot coral, while the light canvas introduces warm whites, a five-stop ink scale, and accent shifts to cobalt-violet and clay-rose. Typography, spacing, motion, and zero-radius geometry remain shared across both modes.
@@ -715,3 +737,15 @@ All breakpoints and collapsing strategies from v1.0 hold.
 | Photography on light canvas | Dark-backdrop renders perform poorly on parchment surfaces |
 | Focus rings on light canvas | 2px signal-day outline passes AA, 3px is preferred for production |
 | Forced dark mode override | `color-scheme` handling is still undocumented in implementation tokens |
+
+---
+
+<!-- skill-map:next -->
+
+## Next skills
+
+- **Next:** [verdant-dark-forest-style](../verdant-dark-forest-style/SKILL.md) (Development): Verdant visual style: dark forest look for environmental analytics
+- **Next section, Code review:** [web-design-guidelines](../../3-code-review/web-design-guidelines/SKILL.md): Review UI code against the Vercel Web Interface Guidelines
+- [All skills by section](../../README.md)
+
+<!-- /skill-map -->

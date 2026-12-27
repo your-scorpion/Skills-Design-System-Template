@@ -1,4 +1,23 @@
+---
+name: decision-checker
+description: Use before writing or changing code that touches persistent or shared state, and for every defect or behaviour change. A state-properties checklist (source of truth, idempotency, concurrency, recovery) followed by a fix-and-test loop.
+---
+
 # Agent Operating Rules: State Design & Testing Discipline
+
+<!-- skill-map:top -->
+
+> **DEVELOPMENT** · section 2 of 5, skill 8 of 10 · [All skills by section](../../README.md)  
+> ← Previous: [senior-ai-engineer](../senior-ai-engineer/SKILL.md) · Next: [soul](../soul/SKILL.md) →
+
+**Contents**
+
+- [Part 1 — State Properties Checklist](#part-1--state-properties-checklist)
+- [Part 2 — The Fix-It Loop](#part-2--the-fix-it-loop)
+- [Part 3 — Test Taxonomy](#part-3--test-taxonomy)
+- [Next skills](#next-skills)
+
+<!-- /skill-map -->
 
 ## Part 1 — State Properties Checklist
 
@@ -68,3 +87,15 @@ Apply this sequence for every defect or behavior change, in order — don't skip
 - **Anti-vacuity assertions** — confirm the test can actually fail — it isn't asserting something trivially true.
 
 **Rule of thumb:** a test that claims to catch a specific defect must demonstrate it would go red without the fix — via mutation testing, deliberate sabotage, or an equivalent method. A green suite that's never been shown capable of failing proves nothing.
+
+---
+
+<!-- skill-map:next -->
+
+## Next skills
+
+- **Next:** [soul](../soul/SKILL.md) (Development): Working character: helpful without filler, opinionated, resourceful
+- **Next section, Code review:** [web-design-guidelines](../../3-code-review/web-design-guidelines/SKILL.md): Review UI code against the Vercel Web Interface Guidelines
+- [All skills by section](../../README.md)
+
+<!-- /skill-map -->

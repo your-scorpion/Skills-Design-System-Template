@@ -5,6 +5,22 @@ description: A glossary skill for LLMs that defines qualitative research terms a
 
 # Researcher’s Vocabulary for Prompts
 
+<!-- skill-map:top -->
+
+> **DISCOVERY** · section 1 of 5, skill 3 of 3 · [All skills by section](../../README.md)  
+> ← Previous: [product-research](../product-research/SKILL.md) · Next: [design-product-interface](../../2-development/design-product-interface/SKILL.md) →
+
+**Contents**
+
+- [When to use this skill](#when-to-use-this-skill)
+- [LLM operating rules](#llm-operating-rules)
+- [Glossary](#glossary)
+- [06 How to insert the vocabulary into a prompt](#06-how-to-insert-the-vocabulary-into-a-prompt)
+- [Prompt snippet](#prompt-snippet)
+- [Next skills](#next-skills)
+
+<!-- /skill-map -->
+
 Definitions of research words that can be inserted into an AI prompt.
 
 Each word has a short definition and an “Often confused with” line. This matters because it shows where a model may make terminology mistakes and confuse the term with similar-sounding words.
@@ -196,3 +212,15 @@ For patterns, state how many people show the pattern and who they are.
 For quotes, preserve the respondent’s exact words and do not merge or shorten them.
 For conclusions, state how many people the conclusion is based on and support it with quotes.
 For recommendations, specify what to do and for whom.
+```
+
+---
+
+<!-- skill-map:next -->
+
+## Next skills
+
+- **Next:** [design-product-interface](../../2-development/design-product-interface/SKILL.md) (Development): User flows, dense B2B screens, large forms and their states
+- [All skills by section](../../README.md)
+
+<!-- /skill-map -->
